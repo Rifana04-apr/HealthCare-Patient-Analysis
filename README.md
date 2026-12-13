@@ -1,4 +1,3 @@
-# HealthCare-Patient-Analysis
 # 🏥 Healthcare Patient Analytics
 
 ## 📌 Project Overview
