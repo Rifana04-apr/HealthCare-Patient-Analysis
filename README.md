@@ -47,12 +47,16 @@ The following data preprocessing activities are included in this project:
 
 The following activities are performed using Excel:
 
-- Missing value detection using COUNTBLANK.
-- Duplicate detection using Remove Duplicates.
-- Data validation and formatting.
-- Outlier detection.
-- Creating a Treatment Cost Category (High Cost / Low Cost).
-- Creating Pivot Tables for summarizing patient data.
+##  Missing value detection using COUNTBLANK
+- Missing values were identified  and using mode numerical columns were replaced.
+## Duplicate detection using Remove Duplicates.
+         checked for duplicates, unfortunately there is no duplicates.
+## Data validation and formatting.
+        Date column formated to dd-mmm-yyyy
+## Creating a Treatment Cost Category (High Cost / Low Cost).
+using "IF" FUNCTION, cost status column is created. 
+## Creating Pivot Tables for summarizing patient data.
+
 
 ### Pivot Table Analysis
 - Patient count by department.
