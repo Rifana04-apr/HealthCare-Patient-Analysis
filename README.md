@@ -46,21 +46,60 @@ The following data preprocessing activities are included in this project:
 ## 📈 Excel Analysis
 
 The following activities are performed using Excel:
+1. Missing Value Detection
 
-##  Missing value detection using COUNTBLANK
-- Missing values were identified  and using mode numerical columns were replaced.
-## Duplicate detection using Remove Duplicates.
-         checked for duplicates, unfortunately there is no duplicates.
-## Data validation and formatting.
-        Date column formated to dd-mmm-yyyy
-## Creating a Treatment Cost Category (High Cost / Low Cost).
-using "IF" FUNCTION, cost status column is created. 
-## Creating Pivot Tables for summarizing patient data.
+Used the COUNTBLANK() function to identify missing values.
 
+Checked missing values across all 12 columns.
 
-### Pivot Table Analysis
+No missing values were identified.
+
+Formula:
+
+=COUNTBLANK(A2:L5001)
+
+2. Duplicate Detection
+
+Used the Remove Duplicates feature.
+
+Checked for duplicate records.
+
+Checked patient IDs for uniqueness.
+
+3. Data Type Formatting
+
+Formatted date columns into the appropriate date format.
+
+Checked numerical and text columns.
+
+Ensured data types were suitable for analysis.
+
+4. Inconsistent Value Checking
+
+Checked categorical columns for inconsistent spelling and spacing.
+
+Used Excel Find & Replace and text functions where necessary.
+
+5. New Column Creation
+
+Created additional columns to support further analysis.
+
+Treatment Cost Category
+
+Classified treatment costs into High Cost and Low Cost.
+
+Used the MEDIAN() and IF() functions.
+
+Formula:
+
+=IF(J2<MEDIAN($J$2:$J$5001),"Low Cost","High Cost")
+
+6. Pivot Table Analysis
+
 - Patient count by department.
+  
 - Average treatment cost by department.
+
 - High Cost vs Low Cost patient distribution.
 
 
