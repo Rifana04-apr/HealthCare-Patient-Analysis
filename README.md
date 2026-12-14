@@ -22,7 +22,6 @@ This project focuses on analyzing healthcare patient data using **Microsoft Exce
 | patient_id | Unique patient identifier |
 | visit_date | Date of patient visit |
 | age_group | Patient age category |
-| gender | Patient gender |
 | region | Geographical region |
 | department | Hospital department |
 | treatment_type | Type of treatment |
@@ -43,11 +42,6 @@ The following data preprocessing activities are included in this project:
 5. Validating numerical values.
 6. Identifying potential outliers using the IQR method.
 7. Creating new columns for further analysis.
-
-### Data Quality Assessment
-- Missing values: 0
-- Duplicate rows: 0
-- Total records: 5,000
 
 ## 📈 Excel Analysis
 
